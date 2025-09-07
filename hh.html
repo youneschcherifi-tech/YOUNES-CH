@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>𝒀𝒐𝒖𝒏𝒆𝒔 ★ | موقعي الشخصي</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body class="bg-gray-100 font-sans">
+
+  <!-- Header -->
+  <header class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white shadow-lg sticky top-0 z-50">
+    <div class="container mx-auto flex justify-between items-center p-4">
+      <h1 class="text-2xl font-bold">𝒀𝒐𝒖𝒏𝒆𝒔 ★</h1>
+      <nav class="space-x-4">
+        <a href="#services" class="hover:text-yellow-300">الخدمات</a>
+        <a href="#portfolio" class="hover:text-yellow-300">المشاريع</a>
+        <a href="#contact" class="hover:text-yellow-300">تواصل</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="h-screen flex flex-col justify-center items-center text-center bg-gradient-to-b from-purple-200 to-white" data-aos="fade-up">
+    <h2 class="text-5xl font-extrabold text-gray-800 mb-4">مرحباً، أنا يونس</h2>
+    <p class="text-lg text-gray-600 max-w-xl">مطور برمجيات أقدم حلول برمجية مبتكرة ومواقع احترافية بتصاميم عصرية وتأثيرات جميلة.</p>
+    <a href="#services" class="mt-6 bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-full shadow-lg transition">استكشف خدماتي</a>
+  </section>
+
+  <!-- Services Section -->
+  <section id="services" class="py-20 bg-white" data-aos="fade-right">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold text-gray-800 mb-10">الخدمات</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-gray-50 rounded-2xl shadow hover:shadow-xl transition">
+          <i class="fa-solid fa-code text-indigo-600 text-4xl mb-4"></i>
+          <h4 class="text-xl font-semibold mb-2">تطوير مواقع</h4>
+          <p class="text-gray-600">إنشاء مواقع حديثة باستخدام أحدث التقنيات.</p>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-2xl shadow hover:shadow-xl transition">
+          <i class="fa-solid fa-mobile-screen-button text-indigo-600 text-4xl mb-4"></i>
+          <h4 class="text-xl font-semibold mb-2">تطبيقات موبايل</h4>
+          <p class="text-gray-600">بناء تطبيقات مرنة وسريعة لنظامي Android و iOS.</p>
+        </div>
+        <div class="p-6 bg-gray-50 rounded-2xl shadow hover:shadow-xl transition">
+          <i class="fa-solid fa-cloud text-indigo-600 text-4xl mb-4"></i>
+          <h4 class="text-xl font-semibold mb-2">حلول سحابية</h4>
+          <p class="text-gray-600">ربط المشاريع بالخدمات السحابية لتجربة سلسة.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section id="portfolio" class="py-20 bg-gray-50" data-aos="fade-left">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold text-gray-800 mb-10">المشاريع</h3>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x250" alt="مشروع 1" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">مشروع 1</h4>
+          <p class="text-gray-600">وصف قصير عن المشروع.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x250" alt="مشروع 2" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">مشروع 2</h4>
+          <p class="text-gray-600">وصف قصير عن المشروع.</p>
+        </div>
+        <div class="p-6 bg-white rounded-2xl shadow hover:shadow-xl transition">
+          <img src="https://via.placeholder.com/400x250" alt="مشروع 3" class="rounded-lg mb-4">
+          <h4 class="text-xl font-semibold mb-2">مشروع 3</h4>
+          <p class="text-gray-600">وصف قصير عن المشروع.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact" class="py-20 bg-white" data-aos="fade-up">
+    <div class="container mx-auto text-center">
+      <h3 class="text-3xl font-bold text-gray-800 mb-10">تواصل</h3>
+      <form class="max-w-lg mx-auto space-y-4">
+        <input type="text" placeholder="الاسم" class="w-full p-3 border rounded-lg">
+        <input type="email" placeholder="البريد الإلكتروني" class="w-full p-3 border rounded-lg">
+        <textarea placeholder="الرسالة" class="w-full p-3 border rounded-lg h-32"></textarea>
+        <button type="submit" class="bg-indigo-600 hover:bg-indigo-700 text-white px-6 py-3 rounded-full shadow-lg transition">إرسال</button
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white text-center py-6">
+    <p>© 2025 𝒀𝒐𝒖𝒏𝒆𝒔 ★ - جميع الحقوق محفوظة</p>
+  </footer>
+
+  <!-- AOS Init -->
+  <script>
+    AOS.init({
+      duration: 1000,
+      once: true
+    });
+  </script>
+</body>
+</html>
